@@ -1,0 +1,30 @@
+/* Cari Bedanya: Pasar Malam — page chrome only. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1d1533;
+  min-height: 100vh;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+main {
+  line-height: 0;
+}
+canvas#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  cursor: crosshair;
+}
+noscript {
+  color: #fff7e8;
+  font-size: 18px;
+  line-height: 1.5;
+  display: block;
+  padding: 2rem;
+}
